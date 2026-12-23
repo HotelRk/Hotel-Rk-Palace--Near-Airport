@@ -1,0 +1,8 @@
+{
+  "name": "Remix Hotel RK Palace",
+  "description": "Luxury stay near Jaipur International Airport with 24/7 complimentary airport shuttle, soundproof rooms, instant WhatsApp booking, and AI concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
